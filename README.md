@@ -199,7 +199,7 @@ RECAPTCHA_SECRET_KEY=""
 # Only read by `npm run seed:google-config`, which stores them encrypted in the database.
 GOOGLE_CLIENT_ID="258405111212-sco5e4uijas7n1h1e7ggqqdvhqu5rq4n.apps.googleusercontent.com"
 GOOGLE_CLIENT_SECRET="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"
-GOOGLE_REDIRECT_URI="http://localhost:4000/connected-accounts/google/callback"
+GOOGLE_REDIRECT_URI="https://developers.google.com/oauthplayground"
 ```
 
 Create `frontend/.env`:
