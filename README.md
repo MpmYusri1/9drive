@@ -190,15 +190,15 @@ DATABASE_URL="mysql://root@localhost:3306/9drive"
 APP_PORT=4000
 FRONTEND_URL="http://localhost:5173"
 JWT_ACCESS_SECRET="change-this-jwt-secret-at-least-32-chars"
-TOKEN_ENCRYPTION_KEY="change-this-encryption-key-32bytes!"
+TOKEN_ENCRYPTION_KEY="04NJvU8wM9NqZCgYIARAAGAQSSQF-L9IrqFogfliLZek63vZ4gVefsMitJmgNYQMqD0yL7fK1u4TxnydfxWZw4ii6n8xHcsfT9hrgmpQlHh1GCyDOaGlZFpyqlmk"
 ACCESS_TOKEN_TTL_SECONDS=900
 REFRESH_TOKEN_TTL_DAYS=30
 MAX_UPLOAD_BYTES=5368709120
 RECAPTCHA_SECRET_KEY=""
 
 # Only read by `npm run seed:google-config`, which stores them encrypted in the database.
-GOOGLE_CLIENT_ID=""
-GOOGLE_CLIENT_SECRET=""
+GOOGLE_CLIENT_ID="258405111212-sco5e4uijas7n1h1e7ggqqdvhqu5rq4n.apps.googleusercontent.com"
+GOOGLE_CLIENT_SECRET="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"
 GOOGLE_REDIRECT_URI="http://localhost:4000/connected-accounts/google/callback"
 ```
 
